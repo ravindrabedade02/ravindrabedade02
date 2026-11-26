@@ -24,7 +24,7 @@
 
 # 💫 About Me
 
-Hi 👋, I'm **Ravindra Bedade**
+Hi 👋, I'm **Ravindra Dnyaneshwar Bedade**
 
 **Frontend Developer | AI & Data Science Student**
 
